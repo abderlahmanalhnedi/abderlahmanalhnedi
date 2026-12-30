@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="182" viewBox="0 0 1000 182" role="img" aria-labelledby="title">
+  <title id="title">Engineering workflow: discover, design, automate, validate, document</title>
+  <style>
+    .beam{stroke-dasharray:60 950;animation:move 6s linear infinite}
+    .glow{transform-box:fill-box;transform-origin:center;animation:pulse 6s ease-in-out infinite}
+    .b{animation-delay:1.2s}.c{animation-delay:2.4s}.d{animation-delay:3.6s}.e{animation-delay:4.8s}
+    @keyframes move{to{stroke-dashoffset:-1010}}
+    @keyframes pulse{0%,100%{opacity:.16}20%{opacity:.88}40%{opacity:.16}}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <rect x=".5" y=".5" width="999" height="181" rx="12" fill="#091b24" stroke="#294b56"/>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <text x="27" y="32" fill="#96dadd" font-size="14" font-weight="bold" letter-spacing="2">ENGINEERING WORKFLOW</text>
+    <path d="M96 84H904" stroke="#254b58" stroke-width="2"/>
+    <path class="beam" d="M96 84H904" stroke="#9ce6e2" stroke-width="4" stroke-linecap="round"/>
+    <g text-anchor="middle" fill="#edf5f6" font-size="19" font-weight="700">
+      <g transform="translate(96 84)"><circle class="glow" r="24" fill="#67d5d8" opacity=".16"/><circle r="16" fill="#163943" stroke="#78d8d9" stroke-width="1.6"/><path d="M-6 0H6M0-6V6" stroke="#bcecec" stroke-width="2"/><text y="53">Discover</text><text y="73" font-size="13" font-weight="normal" fill="#98b9c3">Requirements</text></g>
+      <g transform="translate(298 84)"><circle class="glow b" r="24" fill="#67d5d8" opacity=".16"/><circle r="16" fill="#163943" stroke="#78d8d9" stroke-width="1.6"/><path d="M-6-6H6V6H-6Z" fill="none" stroke="#bcecec" stroke-width="2"/><text y="53">Design</text><text y="73" font-size="13" font-weight="normal" fill="#98b9c3">Architecture</text></g>
+      <g transform="translate(500 84)"><circle class="glow c" r="24" fill="#67d5d8" opacity=".16"/><circle r="16" fill="#163943" stroke="#78d8d9" stroke-width="1.6"/><path d="M-7-5L0 0l-7 5M3 5H8" stroke="#bcecec" stroke-width="2" fill="none"/><text y="53">Automate</text><text y="73" font-size="13" font-weight="normal" fill="#98b9c3">Implementation</text></g>
+      <g transform="translate(702 84)"><circle class="glow d" r="24" fill="#67d5d8" opacity=".16"/><circle r="16" fill="#163943" stroke="#78d8d9" stroke-width="1.6"/><path d="M-7 0l5 5L8-6" fill="none" stroke="#bcecec" stroke-width="2"/><text y="53">Validate</text><text y="73" font-size="13" font-weight="normal" fill="#98b9c3">Tests &amp; security</text></g>
+      <g transform="translate(904 84)"><circle class="glow e" r="24" fill="#67d5d8" opacity=".16"/><circle r="16" fill="#163943" stroke="#78d8d9" stroke-width="1.6"/><path d="M-6-7H6V7H-6ZM-3-3H3M-3 1H3" fill="none" stroke="#bcecec" stroke-width="1.6"/><text y="53">Document</text><text y="73" font-size="13" font-weight="normal" fill="#98b9c3">Evidence</text></g>
+    </g>
+  </g>
+</svg>

@@ -1,191 +1,97 @@
 <div align="center">
-
-# 👋 Hi, I'm Abdelrahman Al Hnedi
-
-### ⚙️ IT Infrastructure · ☁️ Microsoft Cloud · 🔐 Identity & Security · 🤖 Automation · 🧩 App Engineering
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2300&pause=650&color=58B8FF&center=true&vCenter=true&width=860&lines=%E2%98%81%EF%B8%8F+Microsoft+365+%E2%86%92+%F0%9F%94%90+Entra+ID+%E2%86%92+%F0%9F%92%BB+Intune;%E2%9A%99%EF%B8%8F+PowerShell+%E2%86%92+Automation+%E2%86%92+Better+IT;%F0%9F%9B%A1%EF%B8%8F+Secure+it+%E2%80%A2+%F0%9F%A4%96+Automate+it+%E2%80%A2+%F0%9F%9A%80+Improve+it;Building+tools+that+solve+real+IT+problems+%E2%9A%A1" alt="Animated introduction" />
-
-<br>
-
-[![GitHub](https://img.shields.io/badge/GitHub-abderlahmanalhnedi-181717?style=for-the-badge&logo=github)](https://github.com/abderlahmanalhnedi)
-[![Followers](https://img.shields.io/github/followers/abderlahmanalhnedi?style=for-the-badge&logo=github&label=Followers)](https://github.com/abderlahmanalhnedi?tab=followers)
-[![Stars](https://img.shields.io/github/stars/abderlahmanalhnedi?affiliations=OWNER&style=for-the-badge&logo=github&label=Stars)](https://github.com/abderlahmanalhnedi?tab=repositories)
-![Profile Views](https://komarev.com/ghpvc/?username=abderlahmanalhnedi&style=for-the-badge)
-
-<br><br>
-
-<img src="./assets/live-automation-pipeline.svg" width="100%" alt="Animated Microsoft infrastructure pipeline with official product icons" />
-
+  <img src="assets/alhnedi/hero.png" alt="Abdelrahman Al Hnedi — Cloud &amp; Infrastructure · Identity &amp; Security" width="100%"/>
+  <img src="assets/alhnedi/signal.svg" alt="Identity · Security · Automation" width="100%"/>
+  <p>
+    <a href="https://al-hnedi.com/">Website</a> &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/abdelrahman-al-hnedi-217a9b183/">LinkedIn</a> &nbsp;·&nbsp;
+    <a href="https://github.com/abderlahmanalhnedi?tab=repositories">All repositories</a>
+  </p>
 </div>
 
-<img src="./assets/pulse-divider.svg" width="100%" alt="" />
+# Engineering secure, scalable IT environments.
 
-## 👨‍💻 About Me
+I build security-minded software and automation for Microsoft cloud, hybrid identity, endpoint management and enterprise infrastructure. My focus is on solutions that are maintainable, auditable and practical for real IT operations — from administrative tools to native desktop applications.
 
-> 💡 **I build security-minded IT tools and automation around Microsoft cloud, identity, endpoint management and infrastructure — plus cross-platform desktop software for real admin workflows.**
+Based in Dresden, Germany · Open source &amp; self-hosting enthusiast.
 
-<div align="center">
-
-### 🎯 Core Focus
-
-<kbd>☁️ Microsoft 365</kbd>
-<kbd>🔐 Entra ID</kbd>
-<kbd>💻 Intune</kbd>
-<kbd>📨 Exchange Online</kbd>
-<kbd>🏢 Active Directory</kbd>
-<kbd>🛡️ Security</kbd>
-
-<br><br>
-
-### ⚡ What I Build
-
-<kbd>⚙️ PowerShell Automation</kbd>
-<kbd>🪟 Cross-Platform Admin Apps</kbd>
-<kbd>🍎 Native macOS Apps</kbd>
-<kbd>🔌 API Integrations</kbd>
-<kbd>🧰 Internal IT Tools</kbd>
-<kbd>🐳 Containers</kbd>
-
-<br><br>
-
-### 🧠 How I Work
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=1800&pause=450&color=58B8FF&center=true&vCenter=true&width=760&lines=%F0%9F%94%8D+Troubleshoot+%E2%86%92+%F0%9F%A7%A9+Connect+Systems+%E2%86%92+%E2%9A%99%EF%B8%8F+Automate;%F0%9F%A4%96+Automate+%E2%86%92+%F0%9F%93%88+Optimize+%E2%86%92+%F0%9F%9A%80+Improve" alt="Animated work process" />
-
-</div>
-
-<div align="center">
-
-<img src="./assets/ops-console.svg" width="100%" alt="Animated IT operations console" />
-
-</div>
-
-<img src="./assets/pulse-divider.svg" width="100%" alt="" />
-
-## 🚀 Currently Building
-
-| Project | Status | Focus |
-|---|---|---|
-| 📨 **Entra Mail.Send RBAC Tool** | ![Active](https://img.shields.io/badge/ACTIVE-238636?style=flat-square) | Least-privilege Exchange Online Application RBAC with a bilingual cross-platform GUI |
-| 🛡️ **Intune Policy Auditor** | ![Active](https://img.shields.io/badge/ACTIVE-238636?style=flat-square) | Local, read-only policy analysis, conflicts, evidence and reporting |
-| 🖥️ **RemoteHub** | ![Active](https://img.shields.io/badge/ACTIVE-238636?style=flat-square) | Native local-first macOS connection management for SSH, file transfer and RDP |
-| 🔐 **Identity & Lifecycle Automation** | ![Private R&D](https://img.shields.io/badge/PRIVATE_R%26D-8957e5?style=flat-square) | Onboarding, workflow automation and directory integration |
-| 🍎 **Apple Platform App Engineering** | ![Private R&D](https://img.shields.io/badge/PRIVATE_R%26D-8957e5?style=flat-square) | Native Apple-platform architecture, performance and UX |
-
----
-
-## 🧰 Tech Stack
-
-<div align="center">
-
-### ☁️ Microsoft and Infrastructure
-
-![Microsoft 365](https://img.shields.io/badge/Microsoft_365-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
-![Entra ID](https://img.shields.io/badge/Entra_ID-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
-![Intune](https://img.shields.io/badge/Intune-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
-![Exchange Online](https://img.shields.io/badge/Exchange_Online-0078D4?style=for-the-badge&logo=microsoftexchange&logoColor=white)
-![Active Directory](https://img.shields.io/badge/Active_Directory-0A66C2?style=for-the-badge&logo=windows&logoColor=white)
-![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=for-the-badge&logo=windows&logoColor=white)
-
-### ⚙️ Automation and Development
-
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Avalonia](https://img.shields.io/badge/Avalonia-7B2BF9?style=for-the-badge)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge&logo=powerautomate&logoColor=white)
-
-### 🧩 Platforms
-
-![Home Assistant](https://img.shields.io/badge/Home_Assistant-18BCF2?style=for-the-badge&logo=homeassistant&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
-
-</div>
-
-<img src="./assets/pulse-divider.svg" width="100%" alt="" />
-
-## ⭐ Featured Projects
+## Selected work
 
 <table>
-<tr>
-<td width="33%" valign="top">
-
-### 📨 Entra Mail.Send RBAC Tool
-
-Cross-platform admin tool for scoping Exchange Online `Application Mail.Send` to a single shared mailbox.
-
-**PowerShell · Avalonia · .NET · Exchange Online**
-
-[![Open Project](https://img.shields.io/badge/OPEN_PROJECT-0B6EA8?style=for-the-badge&logo=microsoft&logoColor=white)](https://github.com/abderlahmanalhnedi/Entra-MailSend-SharedMailbox-RBAC-GUI)
-
-</td>
-
-<td width="33%" valign="top">
-
-### 🛡️ Intune Policy Auditor
-
-Local, read-only analysis of exported Microsoft Intune policies with conflicts, evidence and traceable reports.
-
-**Python · FastAPI · Intune · Security**
-
-[![Open Project](https://img.shields.io/badge/OPEN_PROJECT-0B6EA8?style=for-the-badge&logo=microsoft&logoColor=white)](https://github.com/abderlahmanalhnedi/Intune-Policy-Auditor)
-
-</td>
-
-<td width="33%" valign="top">
-
-### 🖥️ RemoteHub
-
-Native, local-first macOS connection manager for SSH, SFTP, FTP, FTPS and FreeRDP sessions.
-
-**Swift · SwiftData · Keychain · Networking**
-
-[![Open Project](https://img.shields.io/badge/OPEN_PROJECT-0B6EA8?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/abderlahmanalhnedi/RemoteHub-Public)
-
-</td>
-</tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/abderlahmanalhnedi/Entra-MailSend-SharedMailbox-RBAC-GUI"><img src="assets/alhnedi/project-rbac.svg" alt="Exchange Online application RBAC" width="100%"/></a>
+      <h3>Entra Mail.Send RBAC Tool</h3>
+      Scope Exchange Online Application Mail.Send to a single shared mailbox through a bilingual, cross-platform GUI.
+      <br/><br/><sub>PowerShell · .NET · Avalonia · Exchange Online</sub><br/><br/>
+      <a href="https://github.com/abderlahmanalhnedi/Entra-MailSend-SharedMailbox-RBAC-GUI">Explore repository →</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/abderlahmanalhnedi/Intune-Policy-Auditor"><img src="assets/alhnedi/project-intune.svg" alt="Intune policy analysis and evidence" width="100%"/></a>
+      <h3>Intune Policy Auditor</h3>
+      Local, read-only analysis of exported Intune policies, with conflicts, evidence and traceable reporting.
+      <br/><br/><sub>Python · FastAPI · Intune · Security</sub><br/><br/>
+      <a href="https://github.com/abderlahmanalhnedi/Intune-Policy-Auditor">Explore repository →</a>
+    </td>
+    <td width="34%" valign="top">
+      <a href="https://github.com/abderlahmanalhnedi/RemoteHub-Public"><img src="assets/alhnedi/project-remote.svg" alt="RemoteHub connection management" width="100%"/></a>
+      <h3>RemoteHub</h3>
+      Native local-first macOS connection management for SSH, SFTP, FTP, FTPS and FreeRDP sessions.
+      <br/><br/><sub>Swift · SwiftData · Keychain · Networking</sub><br/><br/>
+      <a href="https://github.com/abderlahmanalhnedi/RemoteHub-Public">Explore repository →</a>
+    </td>
+  </tr>
 </table>
 
-### 🔧 More Public Tools
+Additional tools: [Teams Membership Export](https://github.com/abderlahmanalhnedi/Teams-Membership-Export) · [Home Assistant / Blitzer.de](https://github.com/abderlahmanalhnedi/hass-blitzerde)
 
-- 👥 [**Teams Membership Export**](https://github.com/abderlahmanalhnedi/Teams-Membership-Export) — PowerShell utility for Microsoft 365 / Teams membership reporting.
-- 🏠 [**hass-blitzerde**](https://github.com/abderlahmanalhnedi/hass-blitzerde) — Home Assistant integration work.
+## Microsoft cloud &amp; hybrid infrastructure
 
----
+<img src="assets/alhnedi/architecture.svg" alt="Conceptual flow: hybrid identity, Microsoft cloud, endpoint security and IT operations" width="100%"/>
 
-## 🐍 Live Contribution Activity
+| Domain | Focus &amp; technology |
+|:---|:---|
+| Cloud &amp; Modern Workplace | Microsoft 365, Exchange Online, Teams, Microsoft Graph |
+| Identity &amp; Security | Entra ID, Active Directory, Conditional Access, Defender, least privilege |
+| Endpoint Engineering | Intune, compliance policies, configuration, policy auditing, patch management |
+| Enterprise Infrastructure | Windows Server, Linux, networking, containers, virtualization |
+| Automation &amp; Application Engineering | PowerShell, Python, Swift, .NET, FastAPI, Avalonia, APIs, Git, GitHub Actions, Power Automate |
 
-<div align="center">
+## How I work
+
+<img src="assets/alhnedi/workflow.svg" alt="Discover requirements, design architecture, automate implementation, validate tests and security, document evidence" width="100%"/>
+
+- **Secure by design:** least privilege, secure authentication and clear permission boundaries.
+- **Operational reliability:** practical deployment, rollback, testing and reproducible configuration.
+- **Automation first:** reduce manual work without losing oversight or traceability.
+- **Maintainability:** understandable tools, local-first approaches where appropriate, and useful documentation.
+
+## Current interests
+
+Identity lifecycle automation · Microsoft 365 security tooling · Cross-platform administration · Native Apple-platform engineering · Infrastructure observability · Open-source and Home Assistant integrations.
+
+<details>
+<summary>Explore more engineering visuals</summary>
+<br/>
+<img src="assets/live-automation-pipeline.svg" alt="Microsoft infrastructure automation pipeline" width="100%"/>
+<img src="assets/ops-console.svg" alt="Illustrative IT operations console" width="100%"/>
+</details>
+
+## GitHub contribution activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abderlahmanalhnedi/abderlahmanalhnedi/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abderlahmanalhnedi/abderlahmanalhnedi/output/github-contribution-grid-snake.svg">
-  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/abderlahmanalhnedi/abderlahmanalhnedi/output/github-contribution-grid-snake.svg">
+  <img alt="Animated GitHub contribution grid" src="https://raw.githubusercontent.com/abderlahmanalhnedi/abderlahmanalhnedi/output/github-contribution-grid-snake.svg" width="100%">
 </picture>
 
-<br>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2100&pause=500&color=39D353&center=true&vCenter=true&width=720&lines=commit+%E2%86%92+build+%E2%86%92+test+%E2%86%92+automate+%E2%86%92+repeat;keep+learning+%E2%80%A2+keep+building+%E2%80%A2+keep+improving" alt="Animated workflow text" />
-
+<div align="center">
+  <a href="https://github.com/abderlahmanalhnedi"><img src="https://img.shields.io/github/followers/abderlahmanalhnedi?style=flat-square&amp;label=Followers&amp;color=256e75" alt="GitHub followers"/></a>
+  <a href="https://github.com/abderlahmanalhnedi?tab=repositories"><img src="https://img.shields.io/github/stars/abderlahmanalhnedi?style=flat-square&amp;label=Stars&amp;color=256e75" alt="GitHub stars"/></a>
 </div>
 
-<img src="./assets/pulse-divider.svg" width="100%" alt="" />
+---
 
 <div align="center">
-
-## ⚡ Automate the boring stuff
-
-### 🧠 Understand the infrastructure · 🛡️ Secure it · 🤖 Automate it · 🚀 Improve it
-
-<br>
-
-[![All Repositories](https://img.shields.io/badge/View_All_Repositories-181717?style=for-the-badge&logo=github)](https://github.com/abderlahmanalhnedi?tab=repositories)
-
+  <strong>Understand the infrastructure. Secure it. Automate it. Improve it.</strong>
+  <p><a href="https://al-hnedi.com/">al-hnedi.com</a></p>
 </div>
